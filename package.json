@@ -1,0 +1,10 @@
+{
+  "name": "payatupi-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "micro"
+  },
+  "dependencies": {
+    "micro": "^10.0.1"
+  }
+}
