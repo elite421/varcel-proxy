@@ -28,6 +28,7 @@ export default async function handler(req, res) {
         'Content-Type': req.headers['content-type'] || 'application/json',
         'Accept': req.headers['accept'] || 'application/json',
         'x-api-key': req.headers['x-api-key'] || '',
+        'x-forwarded-for': req.headers['x-forwarded-for'] || req.socket?.remoteAddress || '',
       },
       // Do not include body for GET or HEAD requests
       body: ['POST', 'PUT', 'PATCH'].includes(req.method) && req.body ? JSON.stringify(req.body) : undefined,
